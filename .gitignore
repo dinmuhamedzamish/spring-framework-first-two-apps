@@ -1,0 +1,30 @@
+# Assignment PDF & local personal study files (not part of submitted code)
+*.pdf
+technical_report.md
+stack_vs_heap_game.html
+
+# Maven build outputs
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+
+# IDE & editor files
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.settings/
+.classpath
+.project
+
+# OS & temporary files
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+run.cmd
